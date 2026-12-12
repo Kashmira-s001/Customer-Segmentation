@@ -14,8 +14,6 @@ This project addresses the problem by grouping customers with similar characteri
 
 ## 3. Dataset Description
 
-## 3. Dataset Description
-
 **Dataset:** Mall Customer Segmentation Data
 
 **Dataset Source:** [Kaggle - Customer Segmentation Tutorial in Python](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python)
